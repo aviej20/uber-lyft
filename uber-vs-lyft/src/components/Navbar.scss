@@ -1,0 +1,19 @@
+.navbar-wrapper{
+    display: flex;
+    justify-content: center;
+    padding: 1.5rem;
+    border-bottom: 5px solid #6ba9fa;
+    .navbar{
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        a{
+            color: #F2F0EF;
+        }
+        a:hover{
+            color: #6ba9fa;;
+        }
+    }
+}
